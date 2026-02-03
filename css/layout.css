@@ -1,0 +1,217 @@
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 320px;
+  background: url("../images/bg.jpg") center/cover;
+  position: relative;
+  color: white;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.sidebar-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.avatar {
+  width: 120px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-bottom: 15px;
+}
+
+.socials i {
+  margin: 10px;
+  font-size: 18px;
+}
+
+.contact {
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.cv-btn {
+  padding: 10px 20px;
+  border: none;
+  background: #27ae60;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* MAIN AREA */
+.main {
+  flex: 1;
+  background: white;
+  display: flex;
+  justify-content: center;   /* sentrerer innhold horisontalt */
+  align-items: center;       /* sentrerer vertikalt */
+  padding: 60px;
+  gap: 80px;                 /* avstand mellom tekst og bilde */
+}
+
+
+.text {
+  max-width: 500px;
+}
+
+.text h4 {
+  color: #7f8c8d;
+  margin-bottom: 10px;
+}
+.text h1 {
+  font-size: 52px;
+  font-weight: 700;
+}
+
+.text p {
+  font-size: 18px;
+  color: #555;
+}
+
+
+.buttons button {
+  padding: 12px 25px;
+  border-radius: 6px;
+  border: none;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.primary {
+  background: #27ae60;
+  color: white;
+}
+
+.secondary {
+  background: #ecf0f1;
+}
+
+.profile-pic img {
+  width: 380px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 10px solid #f2f4f7;
+}
+
+.profile-pic {
+  position: relative;
+}
+
+.profile-pic img {
+  position: relative;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  object-fit: cover;
+  z-index: 2;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  gap: 80px;
+  background: linear-gradient(to right, #ffffff, #f7f9fc);
+}
+.text h4 {
+  color: #27ae60;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.text h1 {
+  font-size: 56px;
+  margin-bottom: 20px;
+}
+
+.text p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.8;
+  max-width: 480px;
+}
+.text, .profile-pic {
+  animation: fadeIn 1s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; transform: translateY(20px); }
+}
+.text, .profile-pic {
+  transform: translateY(30px);
+}
+main {
+  flex: 1;
+  background: white;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px;
+}
+
+.profile-pic img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* SEKSJONER */
+section {
+  padding: 80px;
+}
+
+section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* PROSJEKTKORT */
+#project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: #f7f9fc;
+  padding: 20px;
+  border-radius: 10px;
+}
+.menu {
+  margin: 30px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}

@@ -5,51 +5,55 @@
   <title>Min Portefølje</title>
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/layout.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js" defer></script>
 </head>
+
 <body>
+  <div class="container">
 
-<div class="container">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="overlay"></div>
 
-  <!-- SIDEBAR -->
-  <aside class="sidebar">
-    <div class="overlay"></div>
-    <div class="sidebar-content">
-      <img src="images/avatar.png" class="avatar" alt="Avatar">
-      <h2>Dana Shahein</h2>
-      <p>IT Utvikler vidregående skole student</p>
+      <div class="sidebar-content">
+        <img src="images/avatar.png" class="avatar" alt="Avatar">
+        <h2>Dana Shahein</h2>
+        <p>IT utvikler – VGS student</p>
 
-      <div class="socials">
-        <i class="fab fa-twitter"></i>
-        <i class="fab fa-linkedin"></i>
-        <i class="fab fa-facebook"></i>
+        <!-- 🔥 MENYEN SKAL VÆRE HER -->
+        <nav class="menu">
+          <a href="index.html">Hjem</a>
+          <a href="about.html">Om meg</a>
+          <a href="projects.html">Prosjekter</a>
+          <a href="contact.html">Kontakt</a>
+        </nav>
+
+        <div class="socials">
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-linkedin"></i>
+          <i class="fab fa-facebook"></i>
+        </div>
+
+        <p class="contact">📞 41218859<br>✉️ danashahein@icloud.com</p>
+        <button class="cv-btn">Download CV</button>
       </div>
+    </aside>
 
-      <p class="contact">📞 41218859<br>✉️danashahein@icloud.com</p>
+    <!-- MAIN CONTENT -->
+    <main class="page">
+      <section class="hero">
+        <div class="text">
+          <h4>Informasjonsteknologi student</h4>
+          <h1>Dana Shahein</h1>
+          <p>Jeg er en VG2 IT student som er glad i frontend koding og UI/UX design.</p>
+        </div>
 
-      <button class="cv-btn">Download CV</button>
-    </div>
-  </aside>
+        <div class="profile-pic">
+          <img src="images/profile.jpg" alt="Profilbilde">
+        </div>
+      </section>
+    </main>
 
-  <!-- MAIN CONTENT -->
-  <main class="main">
-    <div class="text">
-      <h4>informasjonsteknologi student</h4>
-      <h1>Dana Shahein</h1>
-      <p> Jeg er en vg2 informasjonsteknologi student som er glad i frontend koding og er glad i ux/ui design </p>
-
-      <div class="buttons">
-        <button class="primary">Download CV</button>
-        <button class="secondary">Contact</button>
-      </div>
-    </div>
-
-    <div class="profile-pic">
-      <img src="images/profile.jpg" alt="Profilbilde">
-    </div>
-  </main>
-
-</div>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+  </div>
 </body>
 </html>
