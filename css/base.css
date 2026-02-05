@@ -8,13 +8,14 @@
 
 :root {
   color-scheme: light;
-  --bg: #f7f5f2;
-  --text: #1f2933;
-  --muted: #52616b;
-  --brand: #6d5dfc;
-  --brand-dark: #4a3ff0;
+  --bg: #f5f6f8;
+  --text: #1f2a44;
+  --muted: #5b6777;
+  --brand: #0f2a52;
+  --brand-dark: #0a1c38;
+  --accent: #1c4ed8;
   --card: #ffffff;
-  --border: rgba(31, 41, 51, 0.1);
+  --border: rgba(31, 42, 68, 0.12);
 }
 
 body {
