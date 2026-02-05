@@ -2,54 +2,180 @@
 <html lang="no">
 <head>
   <meta charset="UTF-8" />
-  <title>Min Portefølje</title>
+  <title>Dana Shahein | CV</title>
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/layout.css" />
   <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js" defer></script>
 </head>
 
 <body>
-  <div class="container">
+  <div class="container" id="home">
 
     <!-- SIDEBAR -->
     <aside class="sidebar">
-      <div class="overlay"></div>
-
       <div class="sidebar-content">
-        <img src="images/avatar.png" class="avatar" alt="Avatar">
+        <div class="avatar">DS</div>
         <h2>Dana Shahein</h2>
-        <p>IT utvikler – VGS student</p>
+        <p>IT-utvikler · VGS student</p>
 
-        <!-- 🔥 MENYEN SKAL VÆRE HER -->
         <nav class="menu">
-          <a href="index.html">Hjem</a>
-          <a href="about.html">Om meg</a>
-          <a href="projects.html">Prosjekter</a>
-          <a href="contact.html">Kontakt</a>
+          <a href="#home">Hjem</a>
+          <a href="#about">Om meg</a>
+          <a href="#skills">Ferdigheter</a>
+          <a href="#projects">Prosjekter</a>
+          <a href="#contact">Kontakt</a>
         </nav>
 
         <div class="socials">
-          <i class="fab fa-twitter"></i>
-          <i class="fab fa-linkedin"></i>
-          <i class="fab fa-facebook"></i>
+          <a href="#" aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="#" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
         </div>
 
-        <p class="contact">📞 41218859<br>✉️ danashahein@icloud.com</p>
-        <button class="cv-btn">Download CV</button>
+        <div class="contact">
+          <p>📍 Sandefjord, Norge</p>
+          <p>📞 412 18 859</p>
+          <p>✉️ danashahein@icloud.com</p>
+        </div>
+        <a class="cv-btn" href="#">Last ned CV</a>
       </div>
     </aside>
 
     <!-- MAIN CONTENT -->
     <main class="page">
       <section class="hero">
-        <div class="text">
-          <h4>Informasjonsteknologi student</h4>
-          <h1>Dana Shahein</h1>
-          <p>Jeg er en VG2 IT student som er glad i frontend koding og UI/UX design.</p>
+        <div class="hero-text">
+          <p class="eyebrow">Informasjonsteknologi student</p>
+          <h1>Jeg lager moderne, brukervennlige digitale opplevelser.</h1>
+          <p class="lead">
+            VG2 IT-student med fokus på frontend, design og å skape nettsider som føles
+            profesjonelle og levende.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="#projects">Se prosjekter</a>
+            <a class="btn secondary" href="#contact">Kontakt meg</a>
+          </div>
+          <div class="stats">
+            <div>
+              <h3>12+</h3>
+              <span>UI/UX skisser</span>
+            </div>
+            <div>
+              <h3>8</h3>
+              <span>Ferdige websider</span>
+            </div>
+            <div>
+              <h3>3</h3>
+              <span>Samarbeidsprosjekter</span>
+            </div>
+          </div>
         </div>
+        <div class="hero-card">
+          <div class="card-header">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <div class="card-body">
+            <h2>Dana Shahein</h2>
+            <p>Frontend & UI/UX</p>
+            <ul>
+              <li><i class="fa-solid fa-check"></i> HTML, CSS, JavaScript</li>
+              <li><i class="fa-solid fa-check"></i> Figma prototyper</li>
+              <li><i class="fa-solid fa-check"></i> Responsivt design</li>
+            </ul>
+          </div>
+        </div>
+      </section>
 
-        <div class="profile-pic">
-          <img src="images/profile.jpg" alt="Profilbilde">
+      <section id="about" class="section">
+        <div class="section-header">
+          <h2>Om meg</h2>
+          <p>Jeg liker å kombinere teknologi og kreativitet.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Bakgrunn</h3>
+            <p>
+              Jeg studerer informasjonsteknologi på videregående og jobber aktivt med å
+              utvikle prosjekter som viser mine ferdigheter innen frontend og design.
+            </p>
+          </div>
+          <div class="about-card">
+            <h3>Hva jeg tilbyr</h3>
+            <p>
+              Rene, ryddige og responsive nettsider som er enkle å bruke, med fokus på
+              struktur og visuell flyt.
+            </p>
+          </div>
+          <div class="about-card highlight">
+            <h3>Driver meg</h3>
+            <p>
+              Å skape digitale produkter som føles personlige og profesjonelle, og som
+              gjør inntrykk.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-header">
+          <h2>Ferdigheter</h2>
+          <p>Verktøy og teknologier jeg bruker mest.</p>
+        </div>
+        <div class="skill-grid">
+          <div class="skill-card">
+            <h3>Frontend</h3>
+            <p>HTML5 · CSS3 · JavaScript · Responsivt design</p>
+          </div>
+          <div class="skill-card">
+            <h3>Design</h3>
+            <p>Figma · UI-komponenter · Wireframes</p>
+          </div>
+          <div class="skill-card">
+            <h3>Arbeidsmetode</h3>
+            <p>Teamarbeid · Presentasjon · Strukturert dokumentasjon</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-header">
+          <h2>Utvalgte prosjekter</h2>
+          <p>Et lite utvalg av det jeg har laget.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Skoleplattform</h3>
+            <p>Designet en informasjonsportal med fokus på enkel navigasjon.</p>
+            <span class="tag">UI/UX</span>
+          </article>
+          <article class="project-card">
+            <h3>Event-side</h3>
+            <p>Responsiv landingsside som promoterer et arrangement.</p>
+            <span class="tag">Frontend</span>
+          </article>
+          <article class="project-card">
+            <h3>Portefølje 2.0</h3>
+            <p>Oppgradert design med fokus på personlig merkevare.</p>
+            <span class="tag">Design</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="contact-card">
+          <div>
+            <h2>Klar for samarbeid?</h2>
+            <p>Ta kontakt for skoleprosjekter, praksis eller kreative idéer.</p>
+          </div>
+          <a class="btn primary" href="mailto:danashahein@icloud.com">Send e-post</a>
         </div>
       </section>
     </main>
