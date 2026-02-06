@@ -1,38 +1,60 @@
-document.addEventListener("DOMContentLoaded", () => {
-  loadHome();
-});
-document.addEventListener("DOMContentLoaded", () => {
-  const text = document.querySelector(".text");
-  const pic = document.querySelector(".profile-pic");
+const app = document.getElementById("app");
+const menuButtons = document.querySelectorAll(".menu button");
 
-  text.style.opacity = "0";
-  pic.style.opacity = "0";
+function loadHome() {
+  app.innerHTML = `
+    <section class="hero">
+      <div class="hero-text">
+        <h4>Informasjonsteknologi student</h4>
+        <h1>Dana Shahein</h1>
+        <p>VG2 IT-student med fokus på frontend-utvikling og UI/UX-design.</p>
+        <div class="hero-actions">
+          <button class="primary" id="toProjects">Se prosjekter</button>
+          <button class="secondary" id="toContact">Kontakt meg</button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/profile.jpg" alt="Profilbilde">
+      </div>
+    </section>
+  `;
 
-  setTimeout(() => {
-    text.style.transition = "all 1s ease";
-    text.style.opacity = "1";
-    text.style.transform = "translateY(0)";
-  }, 200);
+  document.getElementById("toProjects").addEventListener("click", loadProjects);
+  document.getElementById("toContact").addEventListener("click", loadContact);
+}
 
-  setTimeout(() => {
-    pic.style.transition = "all 1s ease";
-    pic.style.opacity = "1";
-    pic.style.transform = "translateY(0)";
-  }, 500);
-});
-const buttons = document.querySelectorAll("button");
+function loadProjects() {
+  let html = `<h1>Mine Prosjekter</h1><div class="project-grid">`;
 
-buttons.forEach(btn => {
-  btn.addEventListener("mouseenter", () => {
-    btn.style.transform = "scale(1.05)";
+  projects.forEach(p => {
+    html += `
+      <div class="project-card">
+        <h3>${p.title}</h3>
+        <p>${p.description}</p>
+      </div>`;
   });
 
-  btn.addEventListener("mouseleave", () => {
-    btn.style.transform = "scale(1)";
+  html += `</div>`;
+  app.innerHTML = html;
+}
+
+function loadContact() {
+  app.innerHTML = `
+    <h1>Kontakt</h1>
+    <div class="contact-card">
+      <p><strong>Email:</strong> danashahein@icloud.com</p>
+      <p><strong>Telefon:</strong> 412 18 859</p>
+    </div>
+  `;
+}
+
+menuButtons.forEach(btn => {
+  btn.addEventListener("click", () => {
+    const page = btn.dataset.page;
+    if (page === "home") loadHome();
+    if (page === "projects") loadProjects();
+    if (page === "contact") loadContact();
   });
 });
-window.addEventListener("scroll", () => {
-  const pic = document.querySelector(".profile-pic img");
-  let offset = window.scrollY;
-  pic.style.transform = `translateY(${offset * 0.1}px)`;
-});
+
+loadHome();

@@ -1,16 +1,37 @@
 function loadHome() {
-  document.querySelector(".main").innerHTML = `
-    <div class="text">
-      <h4>Frontend Developer</h4>
-      <h1>Ditt Navn</h1>
-      <p>Jeg lager moderne og brukervennlige nettsider.</p>
-      <div class="buttons">
-        <button class="primary" onclick="loadProjects()">Prosjekter</button>
-        <button class="secondary" onclick="loadContact()">Kontakt</button>
+  document.getElementById("app").innerHTML = `
+    <section class="hero">
+      <div>
+        <h4>Informasjonsteknologi</h4>
+        <h1>Dana Shahein</h1>
+        <p>VG2 IT-student med fokus på frontend og UI/UX design.</p>
+
+        <div class="cards">
+          <div class="info-card">💻 Frontend</div>
+          <div class="info-card">🎨 UI/UX</div>
+          <div class="info-card">⚡ Interaktivitet</div>
+        </div>
       </div>
-    </div>
-    <div class="profile-pic">
-      <img src="images/profile.jpg">
-    </div>
+
+      <div class="hero-image">
+        <img src="images/profile.jpg">
+      </div>
+    </section>
+  `;
+}
+
+function loadProjects() {
+  document.getElementById("app").innerHTML = `
+    <h1>Mine Prosjekter</h1>
+    <div id="project-list" class="project-grid"></div>
+  `;
+  renderProjects();
+}
+
+function loadContact() {
+  document.getElementById("app").innerHTML = `
+    <h1>Kontakt</h1>
+    <p>📧 danashahein@icloud.com</p>
+    <p>📱 412 18 859</p>
   `;
 }

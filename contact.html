@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <title>Kontakt</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">Dana Shahein</div>
+  <div>
+    <a href="index.html">Hjem</a>
+    <a href="projects.html">Prosjekter</a>
+    <a href="about.html">Om meg</a>
+    <a href="contact.html">Kontakt</a>
+  </div>
+</nav>
+
+<section class="container">
+  <h1>Kontakt meg</h1>
+  <p>Du kan nå meg via e-post, telefon eller sosiale medier.</p>
+
+  <ul class="contact-list">
+    <li><strong>Email:</strong> Danashahein@icloud.com</li>
+    <li><strong>Telefon:</strong> +47 41218859</li>
+    <li><strong>LinkedIn:</strong> linkedin.com/in/ola</li>
+    <li><strong>GitHub:</strong>   <a href="https://github.com/danashah-sh" target="_blank">github.com/danashah-sh</a></li>
+  </ul>
+<form action="https://formsubmit.co/danashahein@icloud.com" method="POST">
+  <input type="text" name="name" placeholder="Navn" required>
+  <input type="email" name="email" placeholder="E-post" required>
+  <textarea name="message" placeholder="Melding" rows="5" required></textarea>
+
+  <!-- Hindrer spam -->
+  <input type="hidden" name="_captcha" value="false">
+
+  <!-- Etter sending -->
+  <input type="hidden" name="_next" value="https://dittbrukernavn.github.io/takk.html">
+
+  <button class="primary" type="submit">Send melding</button>
+</form>
+
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
