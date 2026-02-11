@@ -53,10 +53,11 @@ nav a.active {
 }
 
 .hero img {
-  width: 260px;
-  border-radius: 50%;
-  box-shadow: var(--shadow-soft);
+  width: 280px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
 }
+
 
 /* SECTION STYLE */
 .section-soft {
