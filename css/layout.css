@@ -141,7 +141,7 @@ nav a.active {
 
 .certificate-card a {
   text-decoration: none;
-  background-color: var(--secondary); /* blå knapp som .primary */
+  background-color: var(--secondary); 
   color: rgb(255, 255, 255);
   padding: 10px 20px;
   border-radius: 8px;
@@ -149,7 +149,7 @@ nav a.active {
 }
 
 .certificate-card a:hover {
-  background-color: #a49580; /* mørkere blå når man holder musen over */
+  background-color: #a49580; 
 }
 
 
