@@ -7,6 +7,57 @@
   <title>Dana Shahein | Portefølje</title>
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
+  <style>
+    /* Sertifikater seksjon */
+    .certificates-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 30px;
+      justify-content: center;
+    }
+
+    .certificate-card {
+      background: linear-gradient(145deg, #f0f0f0, #ffffff);
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+      flex: 1 1 300px;
+      max-width: 400px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .certificate-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    .certificate-card h3 {
+      margin-bottom: 15px;
+      font-size: 1.3em;
+      color: #333;
+    }
+
+    .certificate-card p {
+      font-size: 1em;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .certificate-card a {
+      text-decoration: none;
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: background-color 0.2s;
+    }
+
+    .certificate-card a:hover {
+      background-color: #45a049;
+    }
+  </style>
 </head>
 
 <body>
@@ -49,8 +100,25 @@
       <li>JavaScript</li>
       <li>Responsivt Design</li>
       <li>UI/UX</li>
-      <li> GitHub</li>
+      <li>GitHub</li>
     </ul>
+  </section>
+
+  <!-- Sertifikater seksjon med kun to kort -->
+  <section class="section-soft container" style="margin-top:60px; padding:50px;">
+    <h2>Sertifikater</h2>
+    <div class="certificates-container">
+      <div class="certificate-card">
+        <h3>HTML & CSS Grunnkurs</h3>
+        <p>Codecademy – Lærte grunnleggende webdesign og stilsetting av nettsider.</p>
+        <a href="link-til-sertifikat1.pdf" target="_blank">Se lisens</a>
+      </div>
+      <div class="certificate-card">
+        <h3>JavaScript Grunnkurs</h3>
+        <p>CodeHS – Lærte grunnleggende programmering og interaktivitet på nettsider.</p>
+        <a href="link-til-sertifikat2.pdf" target="_blank">Se lisens</a>
+      </div>
+    </div>
   </section>
 
   <script src="js/main.js"></script>

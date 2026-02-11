@@ -136,3 +136,18 @@ nav a.active {
   background-color: #a49580;   /* Litt mørkere ved hover */
   transform: scale(1.05);
 }
+
+
+
+.certificate-card a {
+  text-decoration: none;
+  background-color: var(--secondary); /* blå knapp som .primary */
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.certificate-card a:hover {
+  background-color: #a49580; /* mørkere blå når man holder musen over */
+}
