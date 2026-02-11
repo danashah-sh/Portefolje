@@ -111,3 +111,27 @@ nav a.active {
     gap: 10px;
   }
 }
+.skills {
+  list-style: none;        /* Fjerner prikker */
+  padding: 0;
+  margin-top: 20px;
+
+  display: flex;           /* Legger dem på rad */
+  flex-wrap: wrap;         /* Går ned på neste linje */
+  gap: 15px;               /* Avstand mellom dem */
+}
+
+.skills li {
+  background-color: #b8aa95;   /* Myk beige */
+  color: white;
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-weight: 500;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.skills li:hover {
+  background-color: #a49580;   /* Litt mørkere ved hover */
+  transform: scale(1.05);
+}
