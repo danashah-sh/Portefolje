@@ -187,3 +187,40 @@ nav a.active {
     gap: 10px;
   }
 }
+/* ===== ABOUT PAGE TOP SECTION ===== */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  margin-top: 60px;
+  align-items: stretch;
+}
+
+.about-card {
+  background: var(--bg-section);
+  padding: 45px;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-card h1,
+.about-card h2 {
+  margin-bottom: 20px;
+}
+
+.about-card p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
