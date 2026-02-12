@@ -23,33 +23,40 @@
       <a href="contact.html">Kontakt</a>
     </div>
   </nav>
+<section class="contact-wrapper container">
 
-  <section class="container">
+  <div class="contact-info card">
     <h1>Kontakt meg</h1>
     <p>Du kan nå meg via e-post, telefon eller sosiale medier.</p>
 
     <ul class="contact-list">
-      <li><strong>Email:</strong> Danashahein@icloud.com</li>
-      <li><strong>Telefon:</strong> +47 41218859</li>
-      <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/dana-shahein-2775673ab/" target="_blank">linkedin.com/in/dana-shahein-2775673ab</a></li>
-      <li><strong>GitHub:</strong> <a href="https://github.com/danashah-sh" target="_blank">github.com/danashah-sh</a>
+      <li><strong>E-post:</strong> <a href="mailto:Danashahein@icloud.com">Danashahein@icloud.com</a></li>
+      <li><strong>Telefon:</strong> <a href="tel:+4741218859">+47 412 18 859</a></li>
+      <li><strong>LinkedIn:</strong><br>
+        <a href="https://www.linkedin.com/in/dana-shahein-2775673ab/" target="_blank">linkedin.com/in/dana-shahein</a>
+      </li>
+      <li><strong>GitHub:</strong><br>
+        <a href="https://github.com/danashah-sh" target="_blank">github.com/danashah-sh</a>
       </li>
     </ul>
+  </div>
+
+  <div class="contact-form card">
+    <h2>Send meg en melding</h2>
+
     <form action="https://formsubmit.co/danashahein@icloud.com" method="POST">
       <input type="text" name="name" placeholder="Navn" required>
       <input type="email" name="email" placeholder="E-post" required>
       <textarea name="message" placeholder="Melding" rows="5" required></textarea>
 
-      <!-- Hindrer spam -->
       <input type="hidden" name="_captcha" value="false">
-
-      <!-- Etter sending -->
       <input type="hidden" name="_next" value="https://dittbrukernavn.github.io/takk.html">
 
       <button class="primary" type="submit">Send melding</button>
     </form>
+  </div>
 
-  </section>
+</section>
 
   <script src="js/main.js"></script>
 </body>
